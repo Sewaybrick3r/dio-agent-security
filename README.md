@@ -140,3 +140,26 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+---
+
+## Especialização em Cibersegurança (AppSec) — Desafio DIO
+
+### Especialização e por quê
+Especializei o DIO Agent como um mentor de cibersegurança focado em AppSec, para que ele conduza análises de vulnerabilidade como um profissional: entendendo o contexto, avaliando impacto, probabilidade e severidade e orientando a correção de forma segura.
+
+### Arquivos criados ou alterados
+- `skills/vulnerability-analysis/SKILL.md` — roteiro da skill
+- `skills/vulnerability-analysis/README.md` — explicação da skill
+- `agent/knowledge/security-basics.md` — fundamentos de segurança (CIA, vulnerabilidade, ameaça, risco, boas práticas)
+- `agent/persona.md` — trecho de especialista AppSec
+- `AGENTS.md` — nova linha na tabela de skills
+- `app.py` — código vulnerável de laboratório para teste
+
+### Como rodar
+1. Instale o Hermes conforme a documentação oficial.
+2. Abra o terminal na pasta `dio-agent-security` e rode `hermes`.
+3. Peça a análise do `app.py` e observe o agente perguntar o contexto antes de agir.
+
+### Melhoria escolhida
+Análise de vulnerabilidade com classificação padronizada de severidade (impacto + probabilidade), mapeamento MITRE ATT&CK/OWASP e validação pós-correção.
